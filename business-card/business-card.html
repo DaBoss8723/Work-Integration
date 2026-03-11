@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Card Design | Auto-Accounting</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --maroon: #722f37;
+        --maroon-dark: #5a252c;
+        --gold: #d4af37;
+        --gold-light: #e3c45c;
+        --white: #ffffff;
+        --light-grey: #9b9b9b;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px;
+      }
+
+      h1 {
+        color: var(--maroon);
+        margin-bottom: 40px;
+        text-align: center;
+      }
+
+      .cards-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 60px;
+        justify-content: center;
+      }
+
+      .card-wrapper {
+        text-align: center;
+      }
+
+      .card-wrapper h3 {
+        color: var(--maroon);
+        margin-bottom: 20px;
+        font-weight: 600;
+      }
+
+      /* Business Card Dimensions: 3.5in x 2in (standard) = 350px x 200px at 100dpi */
+      .business-card {
+        width: 350px;
+        height: 200px;
+        border-radius: 8px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* ============================================
+           FRONT OF CARD
+           ============================================ */
+      .card-front {
+        background: linear-gradient(
+          135deg,
+          var(--maroon) 0%,
+          var(--maroon-dark) 100%
+        );
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 30px;
+      }
+
+      /* Moon crest in corner */
+      .card-front .moon-crest {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        width: 40px;
+        height: 40px;
+      }
+
+      .card-front .moon-crest svg {
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Logo area */
+      .card-front .logo-container {
+        text-align: center;
+      }
+
+      .card-front .company-name {
+        color: var(--gold);
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        margin-bottom: 5px;
+      }
+
+      .card-front .tagline {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 12px;
+        font-weight: 400;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      /* Decorative line */
+      .card-front .decorative-line {
+        width: 60px;
+        height: 2px;
+        background: linear-gradient(
+          to right,
+          transparent,
+          var(--gold),
+          transparent
+        );
+        margin: 15px 0;
+      }
+
+      /* ============================================
+           BACK OF CARD
+           ============================================ */
+      .card-back {
+        background: var(--white);
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Top section with name and title */
+      .card-back .top-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 15px;
+      }
+
+      .card-back .name-section {
+        flex: 1;
+      }
+
+      .card-back .name {
+        color: var(--maroon);
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 3px;
+      }
+
+      .card-back .title {
+        color: var(--gold);
+        font-size: 11px;
+        font-weight: 500;
+      }
+
+      .card-back .small-logo {
+        width: 45px;
+        height: 45px;
+      }
+
+      .card-back .small-logo svg {
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Contact info */
+      .card-back .contact-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .card-back .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 10px;
+        color: #333;
+      }
+
+      .card-back .contact-item .icon {
+        width: 14px;
+        height: 14px;
+        color: var(--gold);
+      }
+
+      /* Credentials at bottom */
+      .card-back .credentials {
+        border-top: 1px solid #eee;
+        padding-top: 10px;
+        margin-top: auto;
+      }
+
+      .card-back .credentials p {
+        font-size: 7px;
+        color: var(--light-grey);
+        line-height: 1.4;
+      }
+
+      /* Print styles info */
+      .print-info {
+        margin-top: 40px;
+        padding: 20px;
+        background: white;
+        border-radius: 8px;
+        max-width: 600px;
+        text-align: left;
+      }
+
+      .print-info h4 {
+        color: var(--maroon);
+        margin-bottom: 10px;
+      }
+
+      .print-info ul {
+        color: #666;
+        font-size: 14px;
+        line-height: 1.8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Auto-Accounting Business Card Design</h1>
+
+    <div class="cards-container">
+      <!-- Front of Card -->
+      <div class="card-wrapper">
+        <h3>Front</h3>
+        <div class="business-card card-front">
+          <!-- Moon Crest in Corner -->
+          <div class="moon-crest">
+            <svg viewBox="0 0 40 40">
+              <!-- Outer circle -->
+              <circle
+                cx="20"
+                cy="20"
+                r="18"
+                fill="none"
+                stroke="rgba(255,255,255,0.3)"
+                stroke-width="1.5"
+              />
+              <!-- Crescent moon -->
+              <defs>
+                <linearGradient
+                  id="goldGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" style="stop-color: #d4af37" />
+                  <stop offset="100%" style="stop-color: #e3c45c" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M 20 5 A 15 15 0 1 1 20 35 A 10 10 0 1 0 20 5"
+                fill="url(#goldGrad)"
+              />
+              <!-- Stars -->
+              <circle cx="28" cy="12" r="1.2" fill="#D4AF37" />
+              <circle cx="31" cy="20" r="0.8" fill="#D4AF37" />
+              <circle cx="27" cy="27" r="1" fill="#D4AF37" />
+            </svg>
+          </div>
+
+          <div class="logo-container">
+            <div class="company-name">Auto-Accounting</div>
+            <div class="decorative-line"></div>
+            <div class="tagline">Clear Accounting</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Back of Card -->
+      <div class="card-wrapper">
+        <h3>Back</h3>
+        <div class="business-card card-back">
+          <div class="top-section">
+            <div class="name-section">
+              <div class="name">[Your Name]</div>
+              <div class="title">Principal Accountant</div>
+            </div>
+            <div class="small-logo">
+              <svg viewBox="0 0 50 50">
+                <!-- Background circle -->
+                <circle cx="25" cy="25" r="23" fill="#722F37" />
+                <!-- Moon -->
+                <defs>
+                  <linearGradient
+                    id="goldGrad2"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #d4af37" />
+                    <stop offset="100%" style="stop-color: #e3c45c" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M 25 8 A 17 17 0 1 1 25 42 A 11 11 0 1 0 25 8"
+                  fill="url(#goldGrad2)"
+                />
+                <!-- Stars -->
+                <circle cx="34" cy="15" r="1.3" fill="#D4AF37" />
+                <circle cx="37" cy="25" r="0.9" fill="#D4AF37" />
+                <circle cx="33" cy="33" r="1.1" fill="#D4AF37" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                />
+              </svg>
+              <span>contact@auto-accounting.com.au</span>
+            </div>
+            <div class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                />
+              </svg>
+              <span>(02) 1234 5678</span>
+            </div>
+            <div class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                />
+              </svg>
+              <span>Sydney, NSW, Australia</span>
+            </div>
+            <div class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"
+                />
+              </svg>
+              <span>www.auto-accounting.com.au</span>
+            </div>
+          </div>
+
+          <div class="credentials">
+            <p>
+              Tax Agent #12345678 | BAS Agent #87654321 | Chartered Accountant |
+              CPA Australia Member #CA-123456
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="print-info">
+      <h4>Print Specifications</h4>
+      <ul>
+        <li>
+          <strong>Size:</strong> 3.5" x 2" (89mm x 51mm) - Standard business
+          card
+        </li>
+        <li><strong>Paper:</strong> 350gsm matte or silk finish recommended</li>
+        <li>
+          <strong>Front:</strong> Deep maroon (Pantone 7421 C / #722F37) with
+          gold foil accents
+        </li>
+        <li><strong>Back:</strong> White with full color print</li>
+        <li>
+          <strong>Gold:</strong> Pantone 872 C / #D4AF37 (consider gold foil
+          stamping for premium finish)
+        </li>
+        <li><strong>Bleed:</strong> Add 3mm bleed on all sides for printing</li>
+        <li>
+          <strong>Moon Crest:</strong> Consider embossing or spot UV for texture
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>

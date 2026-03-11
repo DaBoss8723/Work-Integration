@@ -1,0 +1,30 @@
+{
+  "name": "auto-accounting-website",
+  "version": "1.0.0",
+  "description": "Auto-Accounting - Bookkeeping & Accounting Services Website",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "tax",
+    "australia",
+    "website"
+  ],
+  "author": "Auto-Accounting",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "nodemailer": "^6.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

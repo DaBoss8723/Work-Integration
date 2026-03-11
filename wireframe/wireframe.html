@@ -1,0 +1,1444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Wireframe | Auto-Accounting</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --maroon: #722f37;
+        --gold: #d4af37;
+        --turquoise: #40e0d0;
+        --grey: #666;
+        --light-grey: #f5f5f5;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: var(--light-grey);
+        padding: 40px;
+        color: var(--grey);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        color: var(--maroon);
+        text-align: center;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        text-align: center;
+        color: var(--grey);
+        margin-bottom: 40px;
+      }
+
+      /* Table of Contents */
+      .toc {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .toc h2 {
+        color: var(--maroon);
+        margin-bottom: 20px;
+      }
+
+      .toc-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+      }
+
+      .toc-item {
+        background: var(--light-grey);
+        padding: 15px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: var(--grey);
+        transition: all 0.3s;
+        border-left: 4px solid var(--gold);
+      }
+
+      .toc-item:hover {
+        background: var(--maroon);
+        color: white;
+      }
+
+      .toc-item h4 {
+        color: var(--maroon);
+        margin-bottom: 5px;
+      }
+
+      .toc-item:hover h4 {
+        color: var(--gold);
+      }
+
+      /* Page Section */
+      .page-section {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .page-section h2 {
+        color: var(--maroon);
+        margin-bottom: 5px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .page-section h2 .file-name {
+        font-size: 14px;
+        color: var(--turquoise);
+        font-weight: normal;
+      }
+
+      .page-description {
+        color: var(--grey);
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+      }
+
+      /* Wireframe Box */
+      .wireframe {
+        background: #fafafa;
+        border: 2px dashed #ddd;
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 30px;
+      }
+
+      .wireframe-title {
+        color: var(--maroon);
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 15px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      /* Wireframe Components */
+      .wire-navbar {
+        background: #e0e0e0;
+        padding: 15px;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+      }
+
+      .wire-logo {
+        width: 120px;
+        height: 30px;
+        background: var(--maroon);
+        border-radius: 3px;
+      }
+
+      .wire-nav-links {
+        display: flex;
+        gap: 20px;
+      }
+
+      .wire-nav-link {
+        width: 60px;
+        height: 15px;
+        background: #bbb;
+        border-radius: 2px;
+      }
+
+      .wire-hero {
+        background: linear-gradient(135deg, var(--maroon), #5a252c);
+        height: 200px;
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        margin-bottom: 15px;
+      }
+
+      .wire-section {
+        background: #f0f0f0;
+        padding: 30px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+      }
+
+      .wire-section-title {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .wire-section-title .bar {
+        width: 200px;
+        height: 20px;
+        background: var(--maroon);
+        margin: 0 auto 10px;
+        border-radius: 3px;
+      }
+
+      .wire-section-title .line {
+        width: 80px;
+        height: 4px;
+        background: var(--gold);
+        margin: 0 auto;
+        border-radius: 2px;
+      }
+
+      .wire-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .wire-card {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .wire-card-icon {
+        width: 50px;
+        height: 50px;
+        background: var(--maroon);
+        border-radius: 50%;
+        margin: 0 auto 15px;
+      }
+
+      .wire-card-title {
+        width: 100px;
+        height: 15px;
+        background: #ddd;
+        margin: 0 auto 10px;
+        border-radius: 3px;
+      }
+
+      .wire-card-text {
+        width: 100%;
+        height: 40px;
+        background: #eee;
+        border-radius: 3px;
+      }
+
+      .wire-footer {
+        background: var(--maroon);
+        padding: 30px;
+        border-radius: 5px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+
+      .wire-footer-col {
+        background: rgba(255, 255, 255, 0.1);
+        height: 100px;
+        border-radius: 5px;
+      }
+
+      .wire-form {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .wire-input {
+        background: #f5f5f5;
+        height: 45px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+      }
+
+      .wire-textarea {
+        background: #f5f5f5;
+        height: 100px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+      }
+
+      .wire-btn {
+        background: var(--maroon);
+        color: white;
+        padding: 12px 30px;
+        border-radius: 5px;
+        display: inline-block;
+      }
+
+      /* Link Map */
+      .link-map {
+        margin-top: 20px;
+      }
+
+      .link-map h4 {
+        color: var(--maroon);
+        margin-bottom: 15px;
+      }
+
+      .link-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .link-table th,
+      .link-table td {
+        text-align: left;
+        padding: 10px 15px;
+        border-bottom: 1px solid #eee;
+      }
+
+      .link-table th {
+        background: var(--light-grey);
+        color: var(--maroon);
+        font-weight: 600;
+      }
+
+      .link-table .link {
+        color: var(--turquoise);
+      }
+
+      /* Functionality List */
+      .functionality-list {
+        list-style: none;
+        margin-top: 20px;
+      }
+
+      .functionality-list li {
+        padding: 10px 15px;
+        background: var(--light-grey);
+        margin-bottom: 8px;
+        border-radius: 5px;
+        border-left: 4px solid var(--gold);
+      }
+
+      .functionality-list li strong {
+        color: var(--maroon);
+      }
+
+      /* Site Map */
+      .site-map {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .site-map h2 {
+        color: var(--maroon);
+        margin-bottom: 20px;
+      }
+
+      .sitemap-visual {
+        text-align: center;
+      }
+
+      .sitemap-home {
+        background: var(--maroon);
+        color: white;
+        padding: 15px 40px;
+        border-radius: 8px;
+        display: inline-block;
+        margin-bottom: 30px;
+        font-weight: 600;
+      }
+
+      .sitemap-level {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+      }
+
+      .sitemap-item {
+        background: var(--gold);
+        color: #333;
+        padding: 12px 25px;
+        border-radius: 8px;
+        position: relative;
+      }
+
+      .sitemap-item::before {
+        content: "";
+        position: absolute;
+        top: -20px;
+        left: 50%;
+        width: 2px;
+        height: 20px;
+        background: #ccc;
+      }
+
+      .sitemap-sub {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .sitemap-sub-item {
+        background: var(--turquoise);
+        color: #333;
+        padding: 8px 15px;
+        border-radius: 5px;
+        font-size: 12px;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding: 20px;
+        }
+
+        .wire-cards {
+          grid-template-columns: 1fr;
+        }
+
+        .wire-footer {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .wire-nav-links {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Auto-Accounting Website Wireframe</h1>
+      <p class="subtitle">Complete structure and functionality overview</p>
+
+      <!-- Table of Contents -->
+      <div class="toc">
+        <h2>📋 Pages Overview</h2>
+        <div class="toc-grid">
+          <a href="#home" class="toc-item">
+            <h4>Home Page</h4>
+            <p>index.html</p>
+          </a>
+          <a href="#services" class="toc-item">
+            <h4>Services Page</h4>
+            <p>services.html</p>
+          </a>
+          <a href="#about" class="toc-item">
+            <h4>About Me Page</h4>
+            <p>about.html</p>
+          </a>
+          <a href="#contact" class="toc-item">
+            <h4>Contact Page</h4>
+            <p>contact.html</p>
+          </a>
+          <a href="#tax-tips" class="toc-item">
+            <h4>Tax Tips Page</h4>
+            <p>tax-tips.html</p>
+          </a>
+          <a href="#docs" class="toc-item">
+            <h4>Legal Documents</h4>
+            <p>docs/</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Site Map -->
+      <div class="site-map">
+        <h2>🗺️ Site Map</h2>
+        <div class="sitemap-visual">
+          <div class="sitemap-home">HOME</div>
+          <div class="sitemap-level">
+            <div class="sitemap-item">Services</div>
+            <div class="sitemap-item">About Me</div>
+            <div class="sitemap-item">Tax Tips</div>
+            <div class="sitemap-item">Contact</div>
+          </div>
+          <div class="sitemap-sub">
+            <div class="sitemap-sub-item">Bookkeeping</div>
+            <div class="sitemap-sub-item">Accounting & GST</div>
+            <div class="sitemap-sub-item">Payroll</div>
+            <div class="sitemap-sub-item">Tax Returns</div>
+            <div class="sitemap-sub-item">Terms & Conditions</div>
+            <div class="sitemap-sub-item">Policies & Procedures</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOME PAGE -->
+      <div class="page-section" id="home">
+        <h2>🏠 Home Page <span class="file-name">index.html</span></h2>
+        <p class="page-description">
+          The main landing page featuring hero slideshow, services overview,
+          owner introduction, and call-to-action sections.
+        </p>
+
+        <div class="wireframe">
+          <div class="wireframe-title">Page Structure</div>
+
+          <!-- Navbar -->
+          <div class="wire-navbar">
+            <div class="wire-logo"></div>
+            <div class="wire-nav-links">
+              <div
+                class="wire-nav-link"
+                style="background: var(--maroon)"
+              ></div>
+              <div class="wire-nav-link"></div>
+              <div class="wire-nav-link"></div>
+              <div class="wire-nav-link"></div>
+              <div class="wire-nav-link"></div>
+            </div>
+          </div>
+
+          <!-- Hero -->
+          <div class="wire-hero">
+            <h3 style="color: white">Welcome to Auto-Accounting</h3>
+            <p style="color: var(--gold)">"Clear Accounting"</p>
+            <div style="margin-top: 15px; display: flex; gap: 15px">
+              <div
+                class="wire-btn"
+                style="background: var(--gold); color: #333"
+              >
+                Explore Services
+              </div>
+              <div
+                class="wire-btn"
+                style="background: transparent; border: 2px solid var(--gold)"
+              >
+                Contact Us
+              </div>
+            </div>
+          </div>
+
+          <!-- Services Section -->
+          <div class="wire-section">
+            <div class="wire-section-title">
+              <div class="bar"></div>
+              <div class="line"></div>
+            </div>
+            <div class="wire-cards">
+              <div class="wire-card">
+                <div class="wire-card-icon"></div>
+                <div class="wire-card-title"></div>
+                <div class="wire-card-text"></div>
+              </div>
+              <div class="wire-card">
+                <div class="wire-card-icon"></div>
+                <div class="wire-card-title"></div>
+                <div class="wire-card-text"></div>
+              </div>
+              <div class="wire-card">
+                <div class="wire-card-icon"></div>
+                <div class="wire-card-title"></div>
+                <div class="wire-card-text"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Section -->
+          <div
+            style="
+              background: var(--turquoise);
+              padding: 30px;
+              border-radius: 5px;
+              text-align: center;
+              margin-bottom: 15px;
+            "
+          >
+            <h4 style="color: #333">Call to Action Section</h4>
+            <p>Book a Free Consultation</p>
+          </div>
+
+          <!-- Footer -->
+          <div class="wire-footer">
+            <div class="wire-footer-col"></div>
+            <div class="wire-footer-col"></div>
+            <div class="wire-footer-col"></div>
+            <div class="wire-footer-col"></div>
+          </div>
+        </div>
+
+        <div class="link-map">
+          <h4>🔗 Links & Navigation</h4>
+          <table class="link-table">
+            <tr>
+              <th>Element</th>
+              <th>Destination</th>
+              <th>Action</th>
+            </tr>
+            <tr>
+              <td>Logo</td>
+              <td class="link">index.html</td>
+              <td>Navigate to home</td>
+            </tr>
+            <tr>
+              <td>Explore Services Button</td>
+              <td class="link">services.html</td>
+              <td>Navigate to services page</td>
+            </tr>
+            <tr>
+              <td>Contact Us Button</td>
+              <td class="link">contact.html</td>
+              <td>Navigate to contact page</td>
+            </tr>
+            <tr>
+              <td>Service Cards</td>
+              <td class="link">services.html#[section]</td>
+              <td>Navigate to specific service</td>
+            </tr>
+            <tr>
+              <td>Book Free Consultation</td>
+              <td class="link">contact.html?consultation=true</td>
+              <td>Navigate with pre-checked consultation option</td>
+            </tr>
+          </table>
+        </div>
+
+        <ul class="functionality-list">
+          <li>
+            <strong>Hero Slideshow:</strong> Auto-rotating city skyline images
+            (5-second intervals)
+          </li>
+          <li>
+            <strong>Scroll Effect:</strong> Navbar shrinks and adds shadow on
+            scroll
+          </li>
+          <li>
+            <strong>Animations:</strong> Fade-in animations as sections come
+            into view
+          </li>
+          <li>
+            <strong>Mobile Menu:</strong> Collapsible hamburger menu on mobile
+            devices
+          </li>
+        </ul>
+      </div>
+
+      <!-- SERVICES PAGE -->
+      <div class="page-section" id="services">
+        <h2>💼 Services Page <span class="file-name">services.html</span></h2>
+        <p class="page-description">
+          Detailed service descriptions with expandable accordion sections for
+          Bookkeeping, Accounting & GST, Payroll, and Tax Returns.
+        </p>
+
+        <div class="wireframe">
+          <div class="wireframe-title">Page Structure</div>
+
+          <!-- Page Header -->
+          <div class="wire-hero" style="height: 120px">
+            <h3 style="color: white">Our Boutique Services</h3>
+            <p style="color: var(--gold)">Tailor-made solutions</p>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 2fr 1fr;
+              gap: 20px;
+              margin-top: 15px;
+            "
+          >
+            <!-- Accordion -->
+            <div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  margin-bottom: 10px;
+                  overflow: hidden;
+                "
+              >
+                <div
+                  style="background: var(--maroon); color: white; padding: 15px"
+                >
+                  Bookkeeping (Expanded)
+                </div>
+                <div style="padding: 20px; background: #f9f9f9">
+                  <p>Service details, bullet points, and enquire button</p>
+                </div>
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-bottom: 10px;
+                "
+              >
+                Accounting & GST (Collapsed)
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-bottom: 10px;
+                "
+              >
+                Payroll Services (Collapsed)
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-bottom: 10px;
+                "
+              >
+                Tax Returns (Collapsed)
+              </div>
+              <div style="background: white; border-radius: 8px; padding: 15px">
+                New Business Startup (Collapsed)
+              </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 20px;
+                  margin-bottom: 15px;
+                "
+              >
+                <h5 style="color: var(--maroon)">Quick Enquiry</h5>
+                <div
+                  class="wire-btn"
+                  style="margin-top: 10px; text-align: center; display: block"
+                >
+                  Contact Us
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--light-grey);
+                  border-radius: 8px;
+                  padding: 20px;
+                "
+              >
+                <h5 style="color: var(--maroon)">Why Choose Us?</h5>
+                <p style="font-size: 12px">Credentials list</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="link-map">
+          <h4>🔗 Links & Navigation</h4>
+          <table class="link-table">
+            <tr>
+              <th>Element</th>
+              <th>Destination</th>
+              <th>Action</th>
+            </tr>
+            <tr>
+              <td>Service Enquire Buttons</td>
+              <td class="link">contact.html?service=[service-name]</td>
+              <td>Navigate with service pre-selected</td>
+            </tr>
+            <tr>
+              <td>URL Hash (#bookkeeping)</td>
+              <td class="link">services.html#bookkeeping</td>
+              <td>Auto-expand specific accordion section</td>
+            </tr>
+          </table>
+        </div>
+
+        <ul class="functionality-list">
+          <li>
+            <strong>Accordion Toggle:</strong> Click to expand/collapse service
+            details (JavaScript)
+          </li>
+          <li>
+            <strong>URL Hash Detection:</strong> Auto-open section based on URL
+            hash parameter
+          </li>
+          <li>
+            <strong>Service Pre-selection:</strong> Pass service parameter to
+            contact form
+          </li>
+          <li>
+            <strong>Sticky Sidebar:</strong> Quick enquiry box stays visible on
+            scroll
+          </li>
+        </ul>
+      </div>
+
+      <!-- ABOUT PAGE -->
+      <div class="page-section" id="about">
+        <h2>👤 About Me Page <span class="file-name">about.html</span></h2>
+        <p class="page-description">
+          Personal story, professional credentials, approach, and values of the
+          business owner.
+        </p>
+
+        <div class="wireframe">
+          <div class="wireframe-title">Page Structure</div>
+
+          <!-- Page Header -->
+          <div class="wire-hero" style="height: 120px">
+            <h3 style="color: white">About Me</h3>
+            <p style="color: var(--gold)">Your trusted partner</p>
+          </div>
+
+          <!-- Story Section -->
+          <div
+            class="wire-section"
+            style="display: flex; gap: 30px; align-items: center"
+          >
+            <div
+              style="
+                width: 200px;
+                height: 200px;
+                background: #ddd;
+                border-radius: 50%;
+                flex-shrink: 0;
+              "
+            ></div>
+            <div style="flex: 1">
+              <h4 style="color: var(--maroon)">My Story</h4>
+              <div
+                style="
+                  background: #e0e0e0;
+                  height: 150px;
+                  border-radius: 5px;
+                  margin-top: 10px;
+                "
+              ></div>
+            </div>
+          </div>
+
+          <!-- Credentials Section -->
+          <div class="wire-section" style="background: var(--light-grey)">
+            <h4
+              style="
+                color: var(--maroon);
+                text-align: center;
+                margin-bottom: 20px;
+              "
+            >
+              Professional Credentials
+            </h4>
+            <div
+              style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px"
+            >
+              <div
+                style="
+                  background: white;
+                  padding: 20px;
+                  border-radius: 8px;
+                  border-left: 4px solid var(--gold);
+                "
+              >
+                Registrations & Memberships
+              </div>
+              <div
+                style="
+                  background: white;
+                  padding: 20px;
+                  border-radius: 8px;
+                  border-left: 4px solid var(--gold);
+                "
+              >
+                Education & Experience
+              </div>
+            </div>
+          </div>
+
+          <!-- Values Section -->
+          <div
+            style="
+              background: var(--maroon);
+              padding: 30px;
+              border-radius: 5px;
+              text-align: center;
+            "
+          >
+            <h4 style="color: white; margin-bottom: 20px">What I Stand For</h4>
+            <div style="display: flex; justify-content: center; gap: 30px">
+              <div style="color: var(--gold)">Care</div>
+              <div style="color: var(--gold)">Integrity</div>
+              <div style="color: var(--gold)">Excellence</div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="functionality-list">
+          <li>
+            <strong>Warm Professional Image:</strong> Owner photo with warm,
+            approachable presentation
+          </li>
+          <li>
+            <strong>Credentials Display:</strong> Light grey credentials (easy
+            to access but not overwhelming)
+          </li>
+          <li>
+            <strong>CTA Button:</strong> Book consultation button throughout
+          </li>
+        </ul>
+      </div>
+
+      <!-- CONTACT PAGE -->
+      <div class="page-section" id="contact">
+        <h2>📧 Contact Page <span class="file-name">contact.html</span></h2>
+        <p class="page-description">
+          Contact form with service selection, consultation booking option, and
+          contact details.
+        </p>
+
+        <div class="wireframe">
+          <div class="wireframe-title">Page Structure</div>
+
+          <!-- Page Header -->
+          <div class="wire-hero" style="height: 120px">
+            <h3 style="color: white">Get In Touch</h3>
+            <p style="color: var(--gold)">We'd love to hear from you</p>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 2fr 1fr;
+              gap: 20px;
+              margin-top: 15px;
+            "
+          >
+            <!-- Form -->
+            <div class="wire-form">
+              <h4 style="color: var(--maroon); margin-bottom: 20px">
+                Send Us an Enquiry
+              </h4>
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px"
+              >
+                <div class="wire-input">Full Name *</div>
+                <div class="wire-input">Email *</div>
+                <div class="wire-input">Phone</div>
+                <div class="wire-input">Service *</div>
+              </div>
+              <div style="margin: 15px 0; display: flex; gap: 20px">
+                <div>○ New Business</div>
+                <div>○ Established</div>
+                <div>○ Individual</div>
+              </div>
+              <div
+                style="
+                  background: var(--light-grey);
+                  padding: 15px;
+                  border-radius: 5px;
+                  margin-bottom: 15px;
+                "
+              >
+                ☐ I'd like a FREE 15-20 minute consultation
+              </div>
+              <div class="wire-textarea">Message *</div>
+              <div style="margin-bottom: 20px">
+                ☐ I agree to Terms & Conditions
+              </div>
+              <div class="wire-btn">Submit Enquiry</div>
+            </div>
+
+            <!-- Sidebar -->
+            <div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 20px;
+                  margin-bottom: 15px;
+                  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+                "
+              >
+                <h5 style="color: var(--maroon)">Contact Details</h5>
+                <p>📧 Email</p>
+                <p>📞 Phone</p>
+                <p>📍 Location</p>
+                <p>🕐 Hours</p>
+              </div>
+              <div
+                style="
+                  background: var(--light-grey);
+                  border-radius: 8px;
+                  padding: 20px;
+                  text-align: center;
+                "
+              >
+                🔒 Your Information is Secure
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="link-map">
+          <h4>🔗 Form Functionality</h4>
+          <table class="link-table">
+            <tr>
+              <th>Feature</th>
+              <th>Functionality</th>
+            </tr>
+            <tr>
+              <td>Email Validation</td>
+              <td>Regex validation for email format</td>
+            </tr>
+            <tr>
+              <td>Required Fields</td>
+              <td>Name, Email, Service, Message, Terms Agreement</td>
+            </tr>
+            <tr>
+              <td>Service Pre-selection</td>
+              <td>?service=bookkeeping auto-selects dropdown</td>
+            </tr>
+            <tr>
+              <td>Consultation Pre-check</td>
+              <td>?consultation=true pre-checks consultation box</td>
+            </tr>
+            <tr>
+              <td>Form Submission</td>
+              <td>POST to /api/contact → Email notification to owner</td>
+            </tr>
+          </table>
+        </div>
+
+        <ul class="functionality-list">
+          <li>
+            <strong>Real-time Validation:</strong> Validate fields on blur with
+            visual feedback
+          </li>
+          <li>
+            <strong>URL Parameters:</strong> Pre-fill service and consultation
+            from URL
+          </li>
+          <li>
+            <strong>Email Notification:</strong> Owner receives email with form
+            details
+          </li>
+          <li>
+            <strong>Success Message:</strong> Confirmation displayed after
+            submission
+          </li>
+          <li>
+            <strong>Loading State:</strong> Button shows spinner during
+            submission
+          </li>
+        </ul>
+      </div>
+
+      <!-- TAX TIPS PAGE -->
+      <div class="page-section" id="tax-tips">
+        <h2>💡 Tax Tips Page <span class="file-name">tax-tips.html</span></h2>
+        <p class="page-description">
+          FAQ-style resource page with tax tips, disclaimers, and admin
+          functionality to add new tips.
+        </p>
+
+        <div class="wireframe">
+          <div class="wireframe-title">Page Structure</div>
+
+          <!-- Disclaimer -->
+          <div
+            style="
+              background: #fff3cd;
+              border-left: 4px solid var(--gold);
+              padding: 15px;
+              border-radius: 0 5px 5px 0;
+              margin-bottom: 15px;
+            "
+          >
+            ⚠️ Important Disclaimer Notice
+          </div>
+
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px">
+            <!-- FAQ Accordion -->
+            <div>
+              <h4 style="color: var(--maroon); margin-bottom: 15px">
+                Frequently Asked Questions
+              </h4>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-bottom: 10px;
+                "
+              >
+                ❓ When do I need to register for GST?
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-bottom: 10px;
+                "
+              >
+                ❓ What records do I need to keep?
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-bottom: 10px;
+                "
+              >
+                ❓ When are BAS returns due?
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-bottom: 10px;
+                "
+              >
+                ❓ Can I claim home office expenses?
+              </div>
+              <div
+                style="
+                  background: #f9f9f9;
+                  border-radius: 8px;
+                  padding: 15px;
+                  margin-top: 30px;
+                "
+              >
+                <h5 style="color: var(--maroon)">
+                  Additional Tips (Owner Added)
+                </h5>
+                <p style="font-size: 12px; color: #666">
+                  Custom tips appear here
+                </p>
+              </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div>
+              <div
+                style="
+                  background: white;
+                  border-radius: 8px;
+                  padding: 20px;
+                  margin-bottom: 15px;
+                "
+              >
+                <h5 style="color: var(--maroon)">Important Tax Dates</h5>
+                <p style="font-size: 12px">Calendar of due dates</p>
+              </div>
+              <div style="background: white; border-radius: 8px; padding: 20px">
+                <h5 style="color: var(--maroon)">Need Help?</h5>
+                <div
+                  class="wire-btn"
+                  style="text-align: center; display: block; margin-top: 10px"
+                >
+                  Contact Us
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full Disclaimer -->
+          <div
+            style="
+              background: var(--light-grey);
+              padding: 20px;
+              border-radius: 5px;
+              margin-top: 20px;
+            "
+          >
+            <h5 style="color: var(--maroon)">Full Disclaimer</h5>
+            <p style="font-size: 12px; color: #666">
+              Complete legal disclaimer text
+            </p>
+          </div>
+
+          <!-- Add Button (Admin) -->
+          <div
+            style="
+              position: absolute;
+              bottom: 20px;
+              right: 20px;
+              width: 50px;
+              height: 50px;
+              background: var(--gold);
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 24px;
+            "
+          >
+            +
+          </div>
+        </div>
+
+        <ul class="functionality-list">
+          <li>
+            <strong>Admin Mode:</strong> Press Ctrl + Shift + A to toggle admin
+            mode
+          </li>
+          <li>
+            <strong>Add Tip Button:</strong> Floating + button appears in admin
+            mode
+          </li>
+          <li>
+            <strong>Add Tip Modal:</strong> Form to add question, answer, and
+            category
+          </li>
+          <li>
+            <strong>Delete Tip:</strong> Delete button appears on custom tips in
+            admin mode
+          </li>
+          <li>
+            <strong>Local Storage:</strong> Custom tips saved in localStorage
+            (can connect to backend)
+          </li>
+          <li>
+            <strong>Export/Import:</strong> Backup and restore tips
+            functionality
+          </li>
+        </ul>
+      </div>
+
+      <!-- LEGAL DOCUMENTS -->
+      <div class="page-section" id="docs">
+        <h2>📄 Legal Documents <span class="file-name">docs/</span></h2>
+        <p class="page-description">
+          Terms & Conditions and Policies & Procedures pages accessible from
+          footer links.
+        </p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px">
+          <div
+            style="
+              background: var(--light-grey);
+              padding: 20px;
+              border-radius: 8px;
+            "
+          >
+            <h4 style="color: var(--maroon)">Terms & Conditions</h4>
+            <p class="link">docs/terms-conditions.html</p>
+            <ul style="font-size: 12px; margin-top: 10px; color: #666">
+              <li>Introduction</li>
+              <li>Services</li>
+              <li>Professional Standards</li>
+              <li>Client Responsibilities</li>
+              <li>Fees and Payment</li>
+              <li>Confidentiality</li>
+              <li>Limitation of Liability</li>
+            </ul>
+          </div>
+          <div
+            style="
+              background: var(--light-grey);
+              padding: 20px;
+              border-radius: 8px;
+            "
+          >
+            <h4 style="color: var(--maroon)">Policies & Procedures</h4>
+            <p class="link">docs/policies-procedures.html</p>
+            <ul style="font-size: 12px; margin-top: 10px; color: #666">
+              <li>Privacy Policy</li>
+              <li>Information Collection</li>
+              <li>Data Security</li>
+              <li>Complaints Procedure</li>
+              <li>Document Retention</li>
+              <li>Anti-Money Laundering</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="link-map" style="margin-top: 20px">
+          <h4>🔗 Footer Links</h4>
+          <table class="link-table">
+            <tr>
+              <th>Link Text</th>
+              <th>Destination</th>
+              <th>Behavior</th>
+            </tr>
+            <tr>
+              <td>Terms & Conditions</td>
+              <td class="link">docs/terms-conditions.html</td>
+              <td>Opens in same tab</td>
+            </tr>
+            <tr>
+              <td>Policies & Procedures</td>
+              <td class="link">docs/policies-procedures.html</td>
+              <td>Opens in same tab</td>
+            </tr>
+            <tr>
+              <td>Contact Us (footer)</td>
+              <td class="link">contact.html</td>
+              <td>Navigate to contact page</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <!-- Technical Overview -->
+      <div class="page-section">
+        <h2>⚙️ Technical Overview</h2>
+        <p class="page-description">
+          Project structure, technologies used, and development notes.
+        </p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px">
+          <div>
+            <h4 style="color: var(--maroon); margin-bottom: 15px">
+              File Structure
+            </h4>
+            <pre
+              style="
+                background: #1e1e1e;
+                color: #d4d4d4;
+                padding: 20px;
+                border-radius: 8px;
+                font-size: 12px;
+                overflow-x: auto;
+              "
+            >
+auto-accounting/
+├── index.html
+├── services.html
+├── about.html
+├── contact.html
+├── tax-tips.html
+├── package.json
+│
+├── css/
+│   └── styles.css
+│
+├── js/
+│   ├── main.js
+│   ├── slideshow.js
+│   ├── form-validation.js
+│   └── tips-manager.js
+│
+├── images/
+│   ├── logo.svg
+│   ├── logo-white.svg
+│   └── favicon.svg
+│
+├── docs/
+│   ├── terms-conditions.html
+│   └── policies-procedures.html
+│
+├── business-card/
+│   └── business-card.html
+│
+├── wireframe/
+│   └── wireframe.html
+│
+└── server/
+    └── server.js
+                    </pre
+            >
+          </div>
+
+          <div>
+            <h4 style="color: var(--maroon); margin-bottom: 15px">
+              Technologies Used
+            </h4>
+            <ul class="functionality-list">
+              <li><strong>HTML5:</strong> Semantic markup</li>
+              <li><strong>CSS3:</strong> Custom properties, Flexbox, Grid</li>
+              <li>
+                <strong>Bootstrap 5:</strong> Responsive layout and components
+              </li>
+              <li>
+                <strong>JavaScript (Vanilla):</strong> Interactivity and
+                validation
+              </li>
+              <li>
+                <strong>Node.js + Express:</strong> Backend server (optional)
+              </li>
+              <li><strong>Google Fonts:</strong> Poppins font family</li>
+              <li><strong>Bootstrap Icons:</strong> Icon library</li>
+            </ul>
+
+            <h4 style="color: var(--maroon); margin: 20px 0 15px">
+              Brand Colors
+            </h4>
+            <div style="display: flex; gap: 10px">
+              <div
+                style="
+                  width: 80px;
+                  height: 60px;
+                  background: #722f37;
+                  border-radius: 5px;
+                  color: white;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 10px;
+                "
+              >
+                Maroon<br />#722F37
+              </div>
+              <div
+                style="
+                  width: 80px;
+                  height: 60px;
+                  background: #40e0d0;
+                  border-radius: 5px;
+                  color: #333;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 10px;
+                "
+              >
+                Turquoise<br />#40E0D0
+              </div>
+              <div
+                style="
+                  width: 80px;
+                  height: 60px;
+                  background: #d4af37;
+                  border-radius: 5px;
+                  color: #333;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 10px;
+                "
+              >
+                Gold<br />#D4AF37
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

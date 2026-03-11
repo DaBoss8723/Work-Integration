@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Auto-Accounting for bookkeeping, accounting, and tax services. Book a free consultation or send us an enquiry."
+    />
+    <meta
+      name="keywords"
+      content="contact accountant, book consultation, accounting enquiry, tax help Australia"
+    />
+    <meta name="author" content="Auto-Accounting" />
+
+    <title>Contact Us | Auto-Accounting - Clear Accounting</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.svg" alt="Auto-Accounting Logo" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tax-tips.html">Tax Tips</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Get In Touch</h1>
+        <p>We'd love to hear from you</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Contact Form -->
+          <div class="col-lg-8">
+            <div class="contact-form-wrapper">
+              <h3 class="text-maroon mb-4">Send Us an Enquiry</h3>
+              <p class="mb-4">
+                Fill out the form below and we'll get back to you within 24
+                hours. All fields marked with
+                <span class="text-maroon">*</span> are required.
+              </p>
+
+              <!-- Success Message -->
+              <div class="alert alert-success d-none" id="formSuccessMessage">
+                <i class="bi bi-check-circle-fill me-2"></i>
+                <strong>Thank you!</strong> Your enquiry has been submitted
+                successfully. We'll be in touch soon.
+              </div>
+
+              <!-- Error Message -->
+              <div class="alert alert-danger d-none" id="formErrorMessage">
+                <i class="bi bi-exclamation-circle-fill me-2"></i>
+                <strong>Oops!</strong> There was an error submitting your form.
+                Please try again.
+              </div>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <!-- Full Name -->
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label required"
+                      >Full Name</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="fullName"
+                      name="fullName"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Please enter your full name.
+                    </div>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="col-md-6">
+                    <label for="email" class="form-label required"
+                      >Email Address</label
+                    >
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Please enter a valid email address.
+                    </div>
+                  </div>
+
+                  <!-- Phone -->
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      name="phone"
+                      placeholder="Optional"
+                    />
+                  </div>
+
+                  <!-- Service Interested In -->
+                  <div class="col-md-6">
+                    <label for="service" class="form-label required"
+                      >Service Interested In</label
+                    >
+                    <select
+                      class="form-select"
+                      id="service"
+                      name="service"
+                      required
+                    >
+                      <option value="" selected disabled>
+                        Select a service...
+                      </option>
+                      <option value="bookkeeping">Bookkeeping</option>
+                      <option value="accounting">Accounting & GST</option>
+                      <option value="payroll">Payroll Services</option>
+                      <option value="tax-returns">Tax Returns</option>
+                      <option value="new-business">New Business Startup</option>
+                      <option value="multiple">Multiple Services</option>
+                      <option value="other">Other / General Enquiry</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a service.</div>
+                  </div>
+
+                  <!-- Business Status -->
+                  <div class="col-12">
+                    <label class="form-label required">Business Status</label>
+                    <div class="d-flex gap-4 flex-wrap">
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="businessStatus"
+                          id="newBusiness"
+                          value="new"
+                          required
+                        />
+                        <label class="form-check-label" for="newBusiness">
+                          New Business / Just Starting Out
+                        </label>
+                      </div>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="businessStatus"
+                          id="establishedBusiness"
+                          value="established"
+                        />
+                        <label
+                          class="form-check-label"
+                          for="establishedBusiness"
+                        >
+                          Established Business
+                        </label>
+                      </div>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="businessStatus"
+                          id="individual"
+                          value="individual"
+                        />
+                        <label class="form-check-label" for="individual">
+                          Individual / Personal Tax
+                        </label>
+                      </div>
+                    </div>
+                    <div
+                      class="invalid-feedback d-block"
+                      id="businessStatusError"
+                      style="display: none !important"
+                    >
+                      Please select your business status.
+                    </div>
+                  </div>
+
+                  <!-- Free Consultation Checkbox -->
+                  <div class="col-12">
+                    <div class="form-check p-3 bg-light rounded">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="freeConsultation"
+                        name="freeConsultation"
+                      />
+                      <label
+                        class="form-check-label fw-semibold"
+                        for="freeConsultation"
+                      >
+                        <i class="bi bi-calendar-check text-gold me-2"></i>
+                        I'd like a FREE 15-20 minute consultation call to
+                        discuss my needs
+                      </label>
+                      <p class="small text-muted mt-2 mb-0 ms-4">
+                        No obligation - just a friendly chat to see how we can
+                        help.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Message -->
+                  <div class="col-12">
+                    <label for="message" class="form-label required"
+                      >Message</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      name="message"
+                      rows="5"
+                      placeholder="Tell us a bit about your situation and how we can help..."
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback">Please enter a message.</div>
+                  </div>
+
+                  <!-- Terms Agreement -->
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="termsAgreement"
+                        name="termsAgreement"
+                        required
+                      />
+                      <label class="form-check-label" for="termsAgreement">
+                        I agree to the
+                        <a
+                          href="docs/terms-conditions.html"
+                          target="_blank"
+                          class="text-maroon"
+                          >Terms & Conditions</a
+                        >
+                        and
+                        <a
+                          href="docs/policies-procedures.html"
+                          target="_blank"
+                          class="text-maroon"
+                          >Privacy Policy</a
+                        >
+                      </label>
+                      <div class="invalid-feedback">
+                        You must agree to the terms and conditions.
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Submit Button -->
+                  <div class="col-12 mt-4">
+                    <button
+                      type="submit"
+                      class="btn btn-primary btn-lg"
+                      id="submitBtn"
+                    >
+                      <i class="bi bi-send me-2"></i>Submit Enquiry
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Contact Info Sidebar -->
+          <div class="col-lg-4">
+            <!-- Contact Details Card -->
+            <div class="card mb-4">
+              <div class="card-header">
+                <h5><i class="bi bi-info-circle me-2"></i>Contact Details</h5>
+              </div>
+              <div class="card-body">
+                <div class="d-flex align-items-start mb-3">
+                  <i
+                    class="bi bi-envelope text-gold me-3"
+                    style="font-size: 1.25rem"
+                  ></i>
+                  <div>
+                    <strong>Email</strong><br />
+                    <a
+                      href="mailto:hajiali8723@gmail.com.au"
+                      class="text-maroon"
+                      >hajiali8723@gmail.com</a
+                    >
+                  </div>
+                </div>
+                <div class="d-flex align-items-start mb-3">
+                  <i
+                    class="bi bi-telephone text-gold me-3"
+                    style="font-size: 1.25rem"
+                  ></i>
+                  <div>
+                    <strong>Phone</strong><br />
+                    <a href="tel:+61432037324" class="text-maroon"
+                      >(61) 0432037324</a
+                    >
+                  </div>
+                </div>
+                <div class="d-flex align-items-start mb-3">
+                  <i
+                    class="bi bi-geo-alt text-gold me-3"
+                    style="font-size: 1.25rem"
+                  ></i>
+                  <div>
+                    <strong>Location</strong><br />
+                    Perth, WA, Australia
+                  </div>
+                </div>
+                <div class="d-flex align-items-start">
+                  <i
+                    class="bi bi-clock text-gold me-3"
+                    style="font-size: 1.25rem"
+                  ></i>
+                  <div>
+                    <strong>Business Hours</strong><br />
+                    Monday - Friday<br />
+                    9:00 AM - 5:00 PM
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Security Assurance Card -->
+            <div class="security-badge">
+              <i class="bi bi-shield-lock"></i>
+              <h5>Your Information is Secure</h5>
+              <p class="text-muted small">
+                We take your privacy seriously. All information submitted
+                through this form is handled with strict confidentiality.
+              </p>
+              <ul class="text-start">
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Secure communication
+                </li>
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Data protection
+                  guaranteed
+                </li>
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Professional standards
+                </li>
+                <li>
+                  <i class="bi bi-check-circle-fill"></i> Quick response within
+                  24hrs
+                </li>
+              </ul>
+            </div>
+
+            <!-- Response Time Note -->
+            <div class="alert alert-info mt-4">
+              <i class="bi bi-clock-history me-2"></i>
+              <strong>Quick Response:</strong> We aim to respond to all
+              enquiries within 24 business hours.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reassurance Section -->
+    <section class="section bg-off-white">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h3 class="text-maroon mb-4">What Happens Next?</h3>
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                  <div
+                    class="bg-maroon text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                    style="width: 50px; height: 50px"
+                  >
+                    <span class="fw-bold">1</span>
+                  </div>
+                  <h6 class="text-maroon">We Receive Your Enquiry</h6>
+                  <p class="small text-muted mb-0">
+                    Your message comes directly to our inbox.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                  <div
+                    class="bg-maroon text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                    style="width: 50px; height: 50px"
+                  >
+                    <span class="fw-bold">2</span>
+                  </div>
+                  <h6 class="text-maroon">We Review Your Needs</h6>
+                  <p class="small text-muted mb-0">
+                    We carefully review your situation to prepare helpful
+                    advice.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                  <div
+                    class="bg-maroon text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                    style="width: 50px; height: 50px"
+                  >
+                    <span class="fw-bold">3</span>
+                  </div>
+                  <h6 class="text-maroon">We Get in Touch</h6>
+                  <p class="small text-muted mb-0">
+                    We respond within 24 hours with personalised guidance.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Brand Column -->
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <img src="images/logo-white.svg" alt="Auto-Accounting Logo" />
+              <h4>Auto-Accounting</h4>
+              <p class="text-white-50">"Clear Accounting"</p>
+              <p class="text-white-50">
+                Boutique bookkeeping and accounting services tailored to your
+                needs.
+              </p>
+            </div>
+            <div class="footer-credentials">
+              <p>Tax Agent Registration: #12345678</p>
+              <p>BAS Agent Registration: #87654321</p>
+              <p>Chartered Accountant | CPA Australia Member</p>
+              <p>Membership #: CA-123456</p>
+            </div>
+          </div>
+
+          <!-- Quick Links Column -->
+          <div class="col-lg-2 col-md-6">
+            <h5>Quick Links</h5>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="about.html">About Me</a></li>
+              <li><a href="tax-tips.html">Tax Tips</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Services Column -->
+          <div class="col-lg-3 col-md-6">
+            <h5>Our Services</h5>
+            <ul class="footer-links">
+              <li><a href="services.html#bookkeeping">Bookkeeping</a></li>
+              <li><a href="services.html#accounting">Accounting & GST</a></li>
+              <li><a href="services.html#payroll">Payroll Services</a></li>
+              <li><a href="services.html#tax-returns">Tax Returns</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Column -->
+          <div class="col-lg-3 col-md-6">
+            <h5>Contact Us</h5>
+            <div class="footer-contact">
+              <p><i class="bi bi-envelope"></i> hajiali8723@gmail.com</p>
+              <p><i class="bi bi-telephone"></i> (61) 1234 5678</p>
+              <p><i class="bi bi-geo-alt"></i> Perth, WA, Australia</p>
+              <p><i class="bi bi-clock"></i> Mon - Fri: 9am - 5pm</p>
+            </div>
+            <div class="footer-social">
+              <a href="#" aria-label="LinkedIn"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <div class="row align-items-center">
+            <div class="col-md-6 text-md-start text-center mb-2 mb-md-0">
+              <p>&copy; 2024 Auto-Accounting. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-md-end text-center">
+              <a href="docs/terms-conditions.html" class="text-white-50 me-3"
+                >Terms & Conditions</a
+              >
+              <a href="docs/policies-procedures.html" class="text-white-50"
+                >Policies & Procedures</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/form-validation.js"></script>
+
+    <!-- URL Parameter Handler -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // Check URL parameters for pre-filling form
+        const urlParams = new URLSearchParams(window.location.search);
+
+        // Pre-select service if provided
+        const service = urlParams.get("service");
+        if (service) {
+          const serviceSelect = document.getElementById("service");
+          if (serviceSelect) {
+            serviceSelect.value = service;
+          }
+        }
+
+        // Check consultation checkbox if requested
+        const consultation = urlParams.get("consultation");
+        if (consultation === "true") {
+          const consultationCheck = document.getElementById("freeConsultation");
+          if (consultationCheck) {
+            consultationCheck.checked = true;
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
